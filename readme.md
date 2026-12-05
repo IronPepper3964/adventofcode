@@ -24,10 +24,10 @@ This code is my attempts to solve the Advent of Code puzzles - Currently for 202
 # Current Progress
 ### 2026
 ``` text
-**......................
+****....................
 
 1   * *
-2   
+2   * *
 3   
 4   
 5   
