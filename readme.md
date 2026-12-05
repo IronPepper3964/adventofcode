@@ -1,9 +1,9 @@
 # Advent of Code Repository
 
-This code is my attempts to solve the Advent of Code puzzles, starting with 2025 (day 6).
+This code is my attempts to solve the Advent of Code puzzles - Currently for 2026.
 
 ## My Goals:
-1. Solve all 2025 puzzles before the end of 2026
+1. Solve all 2026 puzzles before the end of 2027
 2. Do not use AI unless I have solved the problem myself at least once
 3. Solutions should be generalized as much as possible
     * Example - if the puzzle input file contains 3 rows of numbers, the code should be able to handle an arbitrary amount of rows and not rely on the file containing exactly 3 lists (unless the puzzle explicitly states a static number).
@@ -22,17 +22,17 @@ This code is my attempts to solve the Advent of Code puzzles, starting with 2025
     * Improve approaches to solving the puzzles
 
 # Current Progress
-### 2025
+### 2026
 ``` text
-*******...***...........
+**......................
 
 1   * *
-2   * *
-3   * *
-4   * 
+2   
+3   
+4   
 5   
-6   * *
-7   * 
+6   
+7   
 8   
 9   
 10  
